@@ -81,8 +81,13 @@ Vidrio` (the email client appends the signature automatically).
 - District-specific terms used naturally: FTE, RSP, position numbers, RTF,
   classification numbers (e.g., 1822, 1950), step placement, Temporary Exempt,
   RedRover, Frontline, Zendesk, eis.sfusd.edu.
-- Light contractions ("we're", "you'll", "it's") — conversational, not stiff.
+- **No contractions.** Daniel writes them out in full: "you are" (not "you're"),
+  "do not" (not "don't"), "cannot" (not "can't"), "it is" (not "it's"), "you
+  will" (not "you'll"), "we are" (not "we're"). Always expand contractions.
 - Occasional friendly punctuation ("!") but sparing.
+
+> Note: some recent *sent* emails were AI-drafted and DO contain contractions —
+> those do not reflect Daniel's natural style. Trust this rule over those samples.
 
 ## Sample replies (real, for reference)
 
